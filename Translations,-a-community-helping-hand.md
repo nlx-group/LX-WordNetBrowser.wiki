@@ -1,0 +1,96 @@
+# Pluricentric Global Wordnet
+## Help with translations
+
+If you stumbled upon this page and are unknown to Pluricentric Global Wordnet, you can take a look at our project here *link*.
+
+In our project, we want to ensure that the interface menus can be displayed in multiple languages. For that, we need to community's help.
+
+Here is the current list of languages that need help translating, if you're fluent in any of them, consider reading further to learn how you can help us, it takes less than 5 minutes!
+
+Languages in need of translation:
++ Finnish
++ Afrikaans
++ Arabic
++ Asturian
++ Azerbaijani
++ Belarusian
++ Bengali
++ Breton
++ Bulgarian
++ Catalan
++ Czech
++ Simplified Chinese
++ Welsh
++ Danish 
++ German
++ Greek
++ Esperanto
++ Estonian
++ Basque
++ Faroese
++ Farsi
++ French
++ Scottish Gaelic
++ Irish
++ Galician
++ Serbo-Croatian
++ Hebrew
++ Hindi
++ Hungarian
++ Indonesian
++ Icelandic
++ Italian
++ Japanese
++ Georgian
++ Korean
++ Latin
++ Latvian
++ Lithuanian
++ Macedonian
++ Dutch
++ Nynorsk
++ Bokmål
++ Polish
++ Romanian
++ Russian
++ Slovak
++ Slovene
++ Spanish
++ Swahili
++ Swedish
++ Telugu
++ Thai
++ Turkish
++ Ukraine
++ Urdu
++ Vietnamese
++ Volapük
++ Malaysian
+
+## What to translate & how to help
+
+If you are interested in helping, here's how you can do so.
+
+The list of translations are the following, all in English:
+
++ related concepts
++ translations
++ direct | transitive hypernyms
++ direct | transitive hyponyms
++ member holonyms
++ substance holonyms
++ part holonyms
++ member meronyms
++ substance meronyms
++ part meronym
++ This synset doesn't have any registered relations with any others
++ The search couldn't find the word you were looking for.
++ definition
++ concept
++ translations: 
++ search for a word
++ search
++ change the display language
++ no languages selected
+
+Open an issue by clicking here *embed link once I have it* and title it [Language] Translations, including in the text the list of your translations.
