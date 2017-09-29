@@ -1,9 +1,7 @@
 # Pluricentric Global Wordnet
 ## Help with translations
 
-If you stumbled upon this page and are unknown to Pluricentric Global Wordnet, you can take a look at our project here *link*.
-
-In our project, we want to ensure that the interface menus can be displayed in multiple languages. For that, we need to community's help.
+In our project, we want to ensure that the interface menus can be displayed in multiple languages. For that, we need the community's help.
 
 Here is the current list of languages that need help translating, if you're fluent in any of them, consider reading further to learn how you can help us, it takes less than 5 minutes!
 
