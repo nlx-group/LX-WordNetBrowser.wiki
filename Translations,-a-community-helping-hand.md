@@ -93,4 +93,4 @@ The list of translations are the following, all in English:
 + change the display language
 + no languages selected
 
-Open an issue by clicking here *embed link once I have it* and title it [Language] Translations, including in the text the list of your translations.
+Open an issue by clicking [here](https://github.com/nlx-group/LX-WordNetBrowser/issues) and title it [Language] Translations, including in the text the list of your translations.
