@@ -71,6 +71,8 @@ If you are interested in helping, here's how you can do so.
 
 The list of translations are the following, all in English:
 
+### General Menu Interactions
+
 + related concepts
 + translations
 + direct | transitive hypernyms
@@ -81,6 +83,18 @@ The list of translations are the following, all in English:
 + member meronyms
 + substance meronyms
 + part meronym
++ antonyms
++ instance hypernyms
++ instance hyponyms
++ attribute
++ derivationally related forms
++ entailment
++ cause
++ also see
++ verb group
++ similar to
++ participle of verb
++ pertainym
 + This synset doesn't have any registered relations with any others
 + The search couldn't find the word you were looking for.
 + definition
@@ -90,5 +104,67 @@ The list of translations are the following, all in English:
 + search
 + change the display language
 + no languages selected
+
+### Languages
+
++ English
++ Finnish
++ Afrikaans
++ Arabic
++ Asturian
++ Azerbaijani
++ Belarusian
++ Bengali
++ Breton
++ Bulgarian
++ Catalan
++ Czech
++ Chinese
++ Welsh
++ Danish
++ German
++ Greek
++ Esperanto
++ Estonian
++ Basque
++ Faroese
++ Farsi
++ French
++ Scottish Gaelic
++ Irish
++ Galician
++ Serbo-Croatian
++ Hebrew
++ Hindi
++ Hungarian
++ Indonesian
++ Icelandic
++ Italian
++ Japanese
++ Georgian
++ Korean
++ Latin
++ Latvian
++ Lithuanian
++ Macedonian
++ Dutch
++ Nynorsk
++ Bokmål
++ Polish
++ Romanian
++ Russian
++ Slovak
++ Slovene
++ Spanish
++ Swahili
++ Swedish
++ Telugu
++ Thai
++ Turkish
++ Ukranian
++ Urdu
++ Vietnamese
++ Volapük
++ Malaysian
 
 Open an issue by clicking [here](https://github.com/nlx-group/LX-WordNetBrowser/issues) and title it [Language] Translations, including in the text the list of your translations.
